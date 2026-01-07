@@ -114,7 +114,7 @@ export function Footer() {
       </div>
 
       <div className="max-w-[1440px] mx-auto border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400 font-light">
-        <p>© 2025 Adekvat Legal AB. All rights reserved.</p>
+        <p>© 2026 Adekvat Legal AB. All rights reserved.</p>
         <div className="flex gap-6 mt-4 md:mt-0">
           <Link href="#" className="hover:text-[#051c2c]">
             Privacy Policy

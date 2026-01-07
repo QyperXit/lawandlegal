@@ -12,8 +12,7 @@ body {
 /* Explicitly override tailwind's font-serif to use Playfair Display from CDN */
 .font-serif {
   font-family: 'Playfair Display', serif !important;
-  /* Tailwind preflight resets headings to inherit weight, which is 400 from body. 
-     Playfair Display at 400 is what we want unless specified. */
+  /* Tailwind preflight resets headings to inherit weight */
 }
 
 @theme {
