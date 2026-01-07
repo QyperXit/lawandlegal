@@ -5,7 +5,6 @@
   --foreground: #ffffff;
 }
 
-/* Base styles matching the original HTML exactly */
 body {
   font-family: 'Inter', sans-serif;
 }
@@ -38,7 +37,6 @@ body {
   }
 }
 
-/* Manual utility class to ensure animation works regardless of Tailwind scan */
 .animate-in {
   animation: enter-animation 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
 }
