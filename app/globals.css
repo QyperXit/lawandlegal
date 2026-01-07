@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #051c2c;
+  --foreground: #ffffff;
+}
+
+/* Base styles matching the original HTML exactly */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Explicitly override tailwind's font-serif to use Playfair Display from CDN */
+.font-serif {
+  font-family: 'Playfair Display', serif !important;
+  /* Tailwind preflight resets headings to inherit weight, which is 400 from body. 
+     Playfair Display at 400 is what we want unless specified. */
+}
+
+@theme {
+  /* Override Tailwind defaults to map to our CDN fonts */
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --animate-in: enter-animation 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  
+  @keyframes enter-animation {
+    0% {
+      opacity: 0;
+      transform: translateY(20px) scale(0.99);
+      filter: blur(8px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+  }
+}
+
+/* Manual utility class to ensure animation works regardless of Tailwind scan */
+.animate-in {
+  animation: enter-animation 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+/* Ensure headings don't accidentally get bolded by some user agent stylesheets if Tailwind's reset misses */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: inherit;
+}
+
+/* Custom Utilities */
+@utility container-custom {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
